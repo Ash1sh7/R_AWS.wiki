@@ -1,3 +1,3 @@
 # Discussion of anything NOT working
 
-The Application is working perfectly.
+The Application is working.
