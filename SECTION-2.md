@@ -1,6 +1,8 @@
 # **Demonstration of Application working**
 
-First we create a instance by clicking on Launch instance. Then select Ubuntu Server 20.04 LTS (HVM), SSD Volume Type. Then review and launch instance. Then create a key and then convert the pem file into ppk using PuTTYgen. After creating the instance select the instance and click connect. Go to SSH client and copy the host name.
+Login into your AWS console and search for EC2 in the search bar.
+
+We create a instance by clicking on Launch instance. Then select Ubuntu Server 20.04 LTS (HVM), SSD Volume Type, review and launch instance, and create a key and then convert the pem file into ppk using PuTTYgen. After creating the instance select the instance and click connect. Go to SSH client and copy the host name.
 
 ![](https://github.com/Ash1sh7/R_AWS/blob/main/wiki_images/connectinstance.png)
 
