@@ -12,6 +12,8 @@ A session is created.
 
 ![](https://github.com/Ash1sh7/R_AWS/blob/main/wiki_images/EC2instanceterminal.png)
 
+By giving sudo snap install docker, sudo docker login commands in terminal we can connect the PuTTY with docker.
+
 Then use docker pull command to pull the image from the docker Hub.
 
 ![](https://github.com/Ash1sh7/R_AWS/blob/main/wiki_images/dockerpull.png)
