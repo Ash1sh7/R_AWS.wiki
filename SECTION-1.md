@@ -2,6 +2,8 @@
 
 In this project, we will create a Ruby on Rails application that implements a Photo Sharing site only the comments section with data that is already entered into a database.
 
+[YouTube URL ](https://youtu.be/0_00wttJA04)
+
 ** Creating a Docker Container:**
 
 Docker is a tool that allows you to package an application or service together with all of its dependencies into a standardized unit known as a Docker image.
