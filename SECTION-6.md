@@ -1,5 +1,7 @@
 # Special ISSUE 2 : what happens when reboot instance& what can you do?
 
+Use [Elastic IP](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/elastic-ip-addresses-eip.html)
+
 Go to EC2 console, Press on the Elastic IPs.
 And press Allocate elastic Ip addresses. 
 
