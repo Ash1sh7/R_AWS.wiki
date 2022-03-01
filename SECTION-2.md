@@ -1,5 +1,7 @@
 # **Demonstration of Application working**
 
+# [My R_AWS Application](http://54.176.220.156:3000/user/index)
+
 Login into your AWS console and search for EC2 in the search bar.
 
 We create a instance by clicking on Launch instance. Then select Ubuntu Server 20.04 LTS (HVM), SSD Volume Type, review and launch instance, and create a key and then convert the pem file into ppk using PuTTYgen. After creating the instance select the instance and click connect. Go to SSH client and copy the host name.
@@ -44,4 +46,4 @@ click on the commented user to view their photos.
 
 ![](https://github.com/Ash1sh7/R_AWS/blob/main/wiki_images/rails4.png)
 
-[My R_AWS Application](http://54.176.220.156:3000/user/index)
+
