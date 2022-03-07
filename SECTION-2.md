@@ -1,6 +1,6 @@
 # **Demonstration of Application working**
 
-Click on the link to view my application **[My R_AWS Application](http://54.219.138.55:3000/user/index)**
+## Click on the link to view my application **[My R_AWS Application](http://13.52.97.251:3000/user/index)**
 
 Login into your AWS console and search for EC2 in the search bar.
 
